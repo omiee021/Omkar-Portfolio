@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Replace YOUR-USERNAME.github.io with your real address.
+# Note: search engines only read robots.txt at the ROOT of a domain. That works for a repo
+# named YOUR-USERNAME.github.io or for a custom domain, not for a project repo like github.io/my-repo/.
+Sitemap: https://YOUR-USERNAME.github.io/sitemap.xml
